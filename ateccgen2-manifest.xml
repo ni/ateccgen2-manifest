@@ -7,7 +7,6 @@
   <remote alias="repo" fetch="https://git.toradex.com" name="tdx"/>
   <remote alias="repo" fetch="https://github.com/ni" name="ni"/>
   <remote alias="repo" fetch="https://github.com/mendersoftware" name="mender"/>
-  <remote alias="repo" fetch="https://github.com/NI-CHO" name="ni-cho"/>
 
   <default sync-j="4"/>
 
@@ -80,8 +79,8 @@
   <project name="meta-mender" path="layers/meta-mender" remote="mender" revision="8ab74a35a94cd39b7eed8603ab76c15a6d637a4a" upstream="scarthgap"/>
 
   <!-- meta-mender-community: Branch scarthgap -->
-  <!-- https://github.com/NI-CHO/meta-mender-community -->
-  <project name="meta-mender-community" path="layers/meta-mender-community" remote="ni-cho" revision="scarthgap"/>
+  <!-- https://github.com/ni/meta-mender-community -->
+  <project name="meta-mender-community" path="layers/meta-mender-community" remote="ni" revision="scarthgap"/>
 
   <!-- meta-ateccgen2: Branch scarthgap -->
   <project name="meta-ateccgen2.git" path="layers/meta-ateccgen2" remote="ni" revision="scarthgap">
