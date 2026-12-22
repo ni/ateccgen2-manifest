@@ -80,8 +80,8 @@
   <project name="meta-mender" path="layers/meta-mender" remote="mender" revision="8ab74a35a94cd39b7eed8603ab76c15a6d637a4a" upstream="scarthgap"/>
 
   <!-- meta-mender-community: Branch scarthgap -->
-  <!-- https://github.com/NI-CHO/meta-mender-community -->
-  <project name="meta-mender-community" path="layers/meta-mender-community" remote="ni-cho" revision="scarthgap"/>
+  <!-- https://github.com/mendersoftware/meta-mender-community -->
+  <project name="meta-mender-community" path="layers/meta-mender-community" remote="mender" revision="scarthgap"/>
 
   <!-- meta-ateccgen2: Branch scarthgap -->
   <project name="meta-ateccgen2.git" path="layers/meta-ateccgen2" remote="ni" revision="scarthgap">
